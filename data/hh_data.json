@@ -1,0 +1,2589 @@
+{
+    "items": [
+        {
+            "id": "132812284",
+            "premium": false,
+            "name": "Data Engineer",
+            "department": {
+                "id": "rosa-10422-office",
+                "name": "«Роза Хутор» Офис"
+            },
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "237",
+                "name": "Сочи",
+                "url": "https://api.hh.ru/areas/237"
+            },
+            "salary": null,
+            "salary_range": null,
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "село Эстосадок",
+                "street": "Олимпийская улица",
+                "building": "35",
+                "lat": 43.671377,
+                "lng": 40.297543,
+                "description": null,
+                "raw": "село Эстосадок, Олимпийская улица, 35",
+                "metro": null,
+                "metro_stations": [],
+                "id": "16387094"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:30+0300",
+            "created_at": "2026-05-05T18:08:30+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812284",
+            "branding": {
+                "type": "MAKEUP",
+                "tariff": null
+            },
+            "show_logo_in_search": true,
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812284?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812284",
+            "relations": [],
+            "employer": {
+                "id": "10422",
+                "name": "Роза Хутор",
+                "url": "https://api.hh.ru/employers/10422",
+                "alternate_url": "https://hh.ru/employer/10422",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original/1391251.png",
+                    "90": "https://img.hhcdn.ru/employer-logo/7184791.png",
+                    "240": "https://img.hhcdn.ru/employer-logo/7184792.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=10422",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Уверенный опыт программирования на Python (не менее 2-х лет). Понимания концепций построения DWH (типы моделей данных, реляционные объекты). ",
+                "responsibility": "Разработка хранилищ данных, витрин данных. Проектирование, разработка и поддержка ETL-процессов. Контроль качества загружаемых данных (ручные и автоматические тесты DQ). "
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "165",
+                    "name": "Дата-сайентист"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "131894926",
+            "premium": false,
+            "name": "Грумер",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "4",
+                "name": "Новосибирск",
+                "url": "https://api.hh.ru/areas/4"
+            },
+            "salary": {
+                "from": 60000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 60000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": null
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": null,
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:27+0300",
+            "created_at": "2026-05-05T18:08:27+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131894926",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/131894926?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/131894926",
+            "relations": [],
+            "employer": {
+                "id": "11420954",
+                "name": "Зоосалон Пуделек",
+                "url": "https://api.hh.ru/employers/11420954",
+                "alternate_url": "https://hh.ru/employer/11420954",
+                "logo_urls": null,
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=11420954",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Наличие пройденного обучения по грумингу (есть возможность обучиться в компании по программам курсов). Обучаемость, общительность, опрятный внешний вид.",
+                "responsibility": "Стрижка и уходовые процедуры за кошками и собаками разных пород."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FLEXIBLE",
+                    "name": "Свободный"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "40",
+                    "name": "Другое"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812282",
+            "premium": false,
+            "name": "Ведущий менеджер по внутренней рекламе",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "1",
+                "name": "Москва",
+                "url": "https://api.hh.ru/areas/1"
+            },
+            "salary": {
+                "from": 130000,
+                "to": 200000,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 130000,
+                "to": 200000,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": null
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": null,
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:26+0300",
+            "created_at": "2026-05-05T18:08:26+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812282",
+            "show_contacts": false,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812282?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812282",
+            "relations": [],
+            "employer": {
+                "id": "12184121",
+                "name": "Дадашова Юлиана Геннадьевна",
+                "url": "https://api.hh.ru/employers/12184121",
+                "alternate_url": "https://hh.ru/employer/12184121",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original/1496503.png",
+                    "90": "https://img.hhcdn.ru/employer-logo/12276363.png",
+                    "240": "https://img.hhcdn.ru/employer-logo/12276364.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=12184121",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Глубокая экспертиза во внутренней рекламе Wildberries и Ozon: понимание алгоритмов, типов продвижения и принципов работы площадок. Общение через метрики эффективности...",
+                "responsibility": "Построить и развивать стратегию внутренней рекламы на Wildberries и Ozon. Выстраивать процессы внутри отдела, управлять специалистами, распределять нагрузку и ответственность. "
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "40",
+                    "name": "Другое"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between3And6",
+                "name": "От 3 до 6 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812283",
+            "premium": false,
+            "name": "Официант в ресторан Folk от FOLK TEAM",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "1",
+                "name": "Москва",
+                "url": "https://api.hh.ru/areas/1"
+            },
+            "salary": {
+                "from": 170000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 170000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Москва",
+                "street": "Цветной бульвар",
+                "building": "2",
+                "lat": 55.768025,
+                "lng": 37.623483,
+                "description": null,
+                "raw": "Москва, Цветной бульвар, 2",
+                "metro": {
+                    "station_name": "Кузнецкий мост",
+                    "line_name": "Таганско-Краснопресненская",
+                    "station_id": "7.67",
+                    "line_id": "7",
+                    "lat": 55.761498,
+                    "lng": 37.624423,
+                    "hex_color": "943E90"
+                },
+                "metro_stations": [
+                    {
+                        "station_name": "Кузнецкий мост",
+                        "line_name": "Таганско-Краснопресненская",
+                        "station_id": "7.67",
+                        "line_id": "7",
+                        "lat": 55.761498,
+                        "lng": 37.624423,
+                        "hex_color": "943E90"
+                    },
+                    {
+                        "station_name": "Сухаревская",
+                        "line_name": "Калужско-Рижская",
+                        "station_id": "6.137",
+                        "line_id": "6",
+                        "lat": 55.772315,
+                        "lng": 37.63285,
+                        "hex_color": "F07E24"
+                    },
+                    {
+                        "station_name": "Трубная",
+                        "line_name": "Люблинско-Дмитровская",
+                        "station_id": "10.177",
+                        "line_id": "10",
+                        "lat": 55.76771,
+                        "lng": 37.621926,
+                        "hex_color": "BED12C"
+                    },
+                    {
+                        "station_name": "Цветной бульвар",
+                        "line_name": "Серпуховско-Тимирязевская",
+                        "station_id": "9.154",
+                        "line_id": "9",
+                        "lat": 55.771653,
+                        "lng": 37.620466,
+                        "hex_color": "ADACAC"
+                    }
+                ],
+                "id": "15454079"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:26+0300",
+            "created_at": "2026-05-05T18:08:26+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812283",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812283?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812283",
+            "relations": [],
+            "employer": {
+                "id": "5967700",
+                "name": "FOLK TEAM",
+                "url": "https://api.hh.ru/employers/5967700",
+                "alternate_url": "https://hh.ru/employer/5967700",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/6352177.jpeg",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/6352178.jpeg",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/6352179.jpeg"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5967700",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Открытый, общительный, дружелюбный человек. Поддерживаешь ухоженный внешний вид и обладаешь грамотной речью. Преимуществом будет: Релевантный опыт в заведениях с высоким...",
+                "responsibility": null
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_12",
+                    "name": "12 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "TWO_ON_TWO_OFF",
+                    "name": "2/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "89",
+                    "name": "Официант, бармен, бариста"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812279",
+            "premium": false,
+            "name": "Торговый представитель в оконную компанию",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "78",
+                "name": "Самара",
+                "url": "https://api.hh.ru/areas/78"
+            },
+            "salary": {
+                "from": 130000,
+                "to": 250000,
+                "currency": "RUR",
+                "gross": true
+            },
+            "salary_range": {
+                "from": 130000,
+                "to": 250000,
+                "currency": "RUR",
+                "gross": true,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Самара",
+                "street": "Молодёжная улица",
+                "building": "8Б",
+                "lat": 53.258733,
+                "lng": 50.21931,
+                "description": null,
+                "raw": "Самара, Молодёжная улица, 8Б",
+                "metro": null,
+                "metro_stations": [],
+                "id": "17622342"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:24+0300",
+            "created_at": "2026-05-05T18:08:24+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812279",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812279?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812279",
+            "relations": [],
+            "employer": {
+                "id": "10107612",
+                "name": "ИнРОС",
+                "url": "https://api.hh.ru/employers/10107612",
+                "alternate_url": "https://hh.ru/employer/10107612",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/6165292.jpeg",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/6165293.jpeg",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/6165294.jpeg"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=10107612",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Отличные коммуникативные навыки. Опыт в замере окон приветствуется. Мобильность и активность.",
+                "responsibility": "Выполнение продажи и заключение договора на остекление. Замер конструкций из ПВХ и из алюминия."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "FIELD_WORK",
+                    "name": "Разъездной"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_9",
+                    "name": "9 часов"
+                },
+                {
+                    "id": "HOURS_10",
+                    "name": "10 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "SIX_ON_ONE_OFF",
+                    "name": "6/1"
+                },
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "129",
+                    "name": "Торговый представитель"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812281",
+            "premium": false,
+            "name": "Менеджер по продажам",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "2092",
+                "name": "Лобня (Московская область)",
+                "url": "https://api.hh.ru/areas/2092"
+            },
+            "salary": {
+                "from": 130000,
+                "to": null,
+                "currency": "RUR",
+                "gross": true
+            },
+            "salary_range": {
+                "from": 130000,
+                "to": null,
+                "currency": "RUR",
+                "gross": true,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "посёлок совхоза Останкино",
+                "street": "Дорожная улица",
+                "building": "44Ас3",
+                "lat": 56.057845,
+                "lng": 37.40963,
+                "description": null,
+                "raw": "посёлок совхоза Останкино, Дорожная улица, 44Ас3",
+                "metro": null,
+                "metro_stations": [],
+                "id": "25506087"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:24+0300",
+            "created_at": "2026-05-05T18:08:24+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812281",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812281?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812281",
+            "relations": [],
+            "employer": {
+                "id": "2734863",
+                "name": "СК СтройГрупп",
+                "url": "https://api.hh.ru/employers/2734863",
+                "alternate_url": "https://hh.ru/employer/2734863",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/2117621.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/2117622.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/2117623.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=2734863",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Знание продукции для наружных инженерных сетей и других строительных материалов. ВОЗМОЖНО ОБУЧЕНИЕ при наличии свободных мест. Желание зарабатывать! ",
+                "responsibility": "Выполнение заявок поступающих от потенциальных ваших и сторонних покупателей. Проведение переговоров по поставкам на объект строительного ассортимента с постоянными и..."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "70",
+                    "name": "Менеджер по продажам, менеджер по работе с клиентами"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": true,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812276",
+            "premium": false,
+            "name": "DevOps инженер в проект Atomic Wallet",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "2",
+                "name": "Санкт-Петербург",
+                "url": "https://api.hh.ru/areas/2"
+            },
+            "salary": null,
+            "salary_range": null,
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Санкт-Петербург",
+                "street": null,
+                "building": null,
+                "lat": 59.938784,
+                "lng": 30.314997,
+                "description": null,
+                "raw": "Санкт-Петербург",
+                "metro": {
+                    "station_name": "Адмиралтейская",
+                    "line_name": "Фрунзенско-Приморская",
+                    "station_id": "18.258",
+                    "line_id": "18",
+                    "lat": 59.935867,
+                    "lng": 30.31523,
+                    "hex_color": "702785"
+                },
+                "metro_stations": [
+                    {
+                        "station_name": "Адмиралтейская",
+                        "line_name": "Фрунзенско-Приморская",
+                        "station_id": "18.258",
+                        "line_id": "18",
+                        "lat": 59.935867,
+                        "lng": 30.31523,
+                        "hex_color": "702785"
+                    },
+                    {
+                        "station_name": "Гостиный двор",
+                        "line_name": "Невско-Василеостровская",
+                        "station_id": "16.229",
+                        "line_id": "16",
+                        "lat": 59.933933,
+                        "lng": 30.33341,
+                        "hex_color": "009A49"
+                    },
+                    {
+                        "station_name": "Невский проспект",
+                        "line_name": "Московско-Петроградская",
+                        "station_id": "15.217",
+                        "line_id": "15",
+                        "lat": 59.935421,
+                        "lng": 30.327052,
+                        "hex_color": "0078C9"
+                    },
+                    {
+                        "station_name": "Сенная площадь",
+                        "line_name": "Московско-Петроградская",
+                        "station_id": "15.218",
+                        "line_id": "15",
+                        "lat": 59.927135,
+                        "lng": 30.320316,
+                        "hex_color": "0078C9"
+                    }
+                ],
+                "id": "21509652"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:23+0300",
+            "created_at": "2026-05-05T18:08:23+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812276",
+            "show_contacts": false,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812276?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812276",
+            "relations": [],
+            "employer": {
+                "id": "4643258",
+                "name": "Atomic Protocol Systems OU",
+                "url": "https://api.hh.ru/employers/4643258",
+                "alternate_url": "https://hh.ru/employer/4643258",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original/1392125.png",
+                    "90": "https://img.hhcdn.ru/employer-logo/7188283.png",
+                    "240": "https://img.hhcdn.ru/employer-logo/7188284.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4643258",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Наличие коммерческого опыта в DevOps от 3-х лет. Владение стеком (Docker, Nomad/k8s, Podman, Consul, Traefik, Vault...",
+                "responsibility": "Разработкой и поддержкой CI/CD пайплайнов для автоматизации процессов сборки, тестирования и деплоя приложений. Управлением и настройкой контейнеров и оркестрации. "
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": true,
+            "professional_roles": [
+                {
+                    "id": "160",
+                    "name": "DevOps-инженер"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between3And6",
+                "name": "От 3 до 6 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "131131227",
+            "premium": false,
+            "name": "Комплектовщик алкогольной продукции (п. Березовый)",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "5512",
+                "name": "Берёзовый (Краснодарский край)",
+                "url": "https://api.hh.ru/areas/5512"
+            },
+            "salary": {
+                "from": 80000,
+                "to": 120000,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 80000,
+                "to": 120000,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "посёлок Берёзовый",
+                "street": null,
+                "building": null,
+                "lat": 45.15281,
+                "lng": 38.99191,
+                "description": null,
+                "raw": "посёлок Берёзовый",
+                "metro": null,
+                "metro_stations": [],
+                "id": "19761863"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:20+0300",
+            "created_at": "2026-05-05T18:08:20+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131131227",
+            "show_contacts": false,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/131131227?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/131131227",
+            "relations": [],
+            "employer": {
+                "id": "1227216",
+                "name": "АЛТИМА",
+                "url": "https://api.hh.ru/employers/1227216",
+                "alternate_url": "https://hh.ru/employer/1227216",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/2537736.jpeg",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/2537737.jpeg",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/2537738.jpeg"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1227216",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Образование не ниже среднего специального. Опыт работы желателен. Честность, внимательность, умение работать в команде.",
+                "responsibility": "Сборка товара согласно накладной. Поддержание чистоты и порядка на рабочем месте."
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_9",
+                    "name": "9 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": true,
+            "professional_roles": [
+                {
+                    "id": "131",
+                    "name": "Упаковщик, комплектовщик"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "noExperience",
+                "name": "Нет опыта"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "130940120",
+            "premium": false,
+            "name": "Тренер групповых программ World Class (Алексеевская)",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "1",
+                "name": "Москва",
+                "url": "https://api.hh.ru/areas/1"
+            },
+            "salary": null,
+            "salary_range": null,
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Москва",
+                "street": "Маломосковская улица",
+                "building": "14",
+                "lat": 55.812752,
+                "lng": 37.647675,
+                "description": null,
+                "raw": "Москва, Маломосковская улица, 14",
+                "metro": {
+                    "station_name": "Алексеевская",
+                    "line_name": "Калужско-Рижская",
+                    "station_id": "6.8",
+                    "line_id": "6",
+                    "lat": 55.807794,
+                    "lng": 37.638699,
+                    "hex_color": "F07E24"
+                },
+                "metro_stations": [
+                    {
+                        "station_name": "Алексеевская",
+                        "line_name": "Калужско-Рижская",
+                        "station_id": "6.8",
+                        "line_id": "6",
+                        "lat": 55.807794,
+                        "lng": 37.638699,
+                        "hex_color": "F07E24"
+                    },
+                    {
+                        "station_name": "ВДНХ",
+                        "line_name": "Калужско-Рижская",
+                        "station_id": "6.27",
+                        "line_id": "6",
+                        "lat": 55.819626,
+                        "lng": 37.640751,
+                        "hex_color": "F07E24"
+                    }
+                ],
+                "id": "18883777"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:15+0300",
+            "created_at": "2026-05-05T18:08:15+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=130940120",
+            "branding": {
+                "type": "MAKEUP",
+                "tariff": null
+            },
+            "show_logo_in_search": true,
+            "show_contacts": false,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/130940120?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/130940120",
+            "relations": [],
+            "employer": {
+                "id": "2325",
+                "name": "World Class",
+                "url": "https://api.hh.ru/employers/2325",
+                "alternate_url": "https://hh.ru/employer/2325",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original/1407283.png",
+                    "90": "https://img.hhcdn.ru/employer-logo/7248796.png",
+                    "240": "https://img.hhcdn.ru/employer-logo/7248797.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=2325",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Опыт работы инструктором групповых программ. Спортивная квалификация, наличие сертификатов приветствуется. Опыт работы персональным тренером.",
+                "responsibility": "Проведение групповых занятий по таким направлениям как: функциональные и силовые классы (BodyCombat, Step и.т.д). Проведение персональных тренировок. "
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "FLEXIBLE",
+                    "name": "По договорённости"
+                },
+                {
+                    "id": "OTHER",
+                    "name": "Другое"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FLEXIBLE",
+                    "name": "Свободный"
+                },
+                {
+                    "id": "OTHER",
+                    "name": "Другое"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "138",
+                    "name": "Фитнес-тренер, инструктор тренажерного зала"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "131795101",
+            "premium": false,
+            "name": "Менеджер по маркетингу",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "2",
+                "name": "Санкт-Петербург",
+                "url": "https://api.hh.ru/areas/2"
+            },
+            "salary": {
+                "from": 100000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 100000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Санкт-Петербург",
+                "street": "Сердобольская улица",
+                "building": "65",
+                "lat": 59.987132,
+                "lng": 30.312985,
+                "description": null,
+                "raw": "Санкт-Петербург, Сердобольская улица, 65",
+                "metro": {
+                    "station_name": "Лесная",
+                    "line_name": "Кировско-Выборгская",
+                    "station_id": "14.195",
+                    "line_id": "14",
+                    "lat": 59.984947,
+                    "lng": 30.344259,
+                    "hex_color": "D6083B"
+                },
+                "metro_stations": [
+                    {
+                        "station_name": "Лесная",
+                        "line_name": "Кировско-Выборгская",
+                        "station_id": "14.195",
+                        "line_id": "14",
+                        "lat": 59.984947,
+                        "lng": 30.344259,
+                        "hex_color": "D6083B"
+                    },
+                    {
+                        "station_name": "Петроградская",
+                        "line_name": "Московско-Петроградская",
+                        "station_id": "15.215",
+                        "line_id": "15",
+                        "lat": 59.966389,
+                        "lng": 30.311293,
+                        "hex_color": "0078C9"
+                    },
+                    {
+                        "station_name": "Пионерская",
+                        "line_name": "Московско-Петроградская",
+                        "station_id": "15.213",
+                        "line_id": "15",
+                        "lat": 60.002487,
+                        "lng": 30.296759,
+                        "hex_color": "0078C9"
+                    },
+                    {
+                        "station_name": "Чёрная речка",
+                        "line_name": "Московско-Петроградская",
+                        "station_id": "15.214",
+                        "line_id": "15",
+                        "lat": 59.985455,
+                        "lng": 30.300833,
+                        "hex_color": "0078C9"
+                    }
+                ],
+                "id": "24806732"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:13+0300",
+            "created_at": "2026-05-05T18:08:13+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=131795101",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/131795101?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/131795101",
+            "relations": [],
+            "employer": {
+                "id": "100890",
+                "name": "Гефест, группа компаний",
+                "url": "https://api.hh.ru/employers/100890",
+                "alternate_url": "https://hh.ru/employer/100890",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/118906.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/332254.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/405111.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=100890",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Опыт работы в данном направлении не менее 5-ти лет. Высшее профильное образование. Доп. курсы повышения квалификации и знание анг. ",
+                "responsibility": "Разработка и печать каталога о компании. Разработка презентаций различной направленности: для заказчиков, дилеров, акционеров и пр.. Разработка и заказ полиграфической..."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "68",
+                    "name": "Менеджер по маркетингу, интернет-маркетолог"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between3And6",
+                "name": "От 3 до 6 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812272",
+            "premium": false,
+            "name": "Официант",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "2759",
+                "name": "Ташкент",
+                "url": "https://api.hh.ru/areas/2759"
+            },
+            "salary": {
+                "from": 240000,
+                "to": 250000,
+                "currency": "UZS",
+                "gross": true
+            },
+            "salary_range": {
+                "from": 240000,
+                "to": 250000,
+                "currency": "UZS",
+                "gross": true,
+                "mode": {
+                    "id": "SHIFT",
+                    "name": "За смену"
+                },
+                "frequency": {
+                    "id": "WEEKLY",
+                    "name": "Раз в неделю"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Ташкент",
+                "street": "Мирзо-Улугбекский район, улица Шахрисабз",
+                "building": "31Б",
+                "lat": 41.312099,
+                "lng": 69.285854,
+                "description": null,
+                "raw": "Ташкент, Мирзо-Улугбекский район, улица Шахрисабз, 31Б",
+                "metro": null,
+                "metro_stations": [],
+                "id": "25718567"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:12+0300",
+            "created_at": "2026-05-05T18:08:12+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812272",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812272?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812272",
+            "relations": [],
+            "employer": {
+                "id": "12773806",
+                "name": "Broccoli Park",
+                "url": "https://api.hh.ru/employers/12773806",
+                "alternate_url": "https://hh.ru/employer/12773806",
+                "logo_urls": null,
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=12773806",
+                "country_id": 6,
+                "accredited_it_employer": false,
+                "trusted": false
+            },
+            "snippet": {
+                "requirement": "Опыт работы официантом приветствуется (можно без опыта — обучаем). Грамотная речь и вежливость. Коммуникабельность и доброжелательность. Опрятный внешний вид. ",
+                "responsibility": "Подача блюд и напитков согласно стандартам сервиса. Соблюдение стандартов обслуживания и корпоративных правил. Подготовка зала к открытию и закрытию смены. "
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_11",
+                    "name": "11 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "SIX_ON_ONE_OFF",
+                    "name": "6/1"
+                },
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": true,
+            "professional_roles": [
+                {
+                    "id": "89",
+                    "name": "Официант, бармен, бариста"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": true,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812273",
+            "premium": false,
+            "name": "Бухгалтер",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "90",
+                "name": "Томск",
+                "url": "https://api.hh.ru/areas/90"
+            },
+            "salary": null,
+            "salary_range": null,
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Томск",
+                "street": "Московский тракт",
+                "building": "107",
+                "lat": 56.460541,
+                "lng": 84.938189,
+                "description": null,
+                "raw": "Томск, Московский тракт, 107",
+                "metro": null,
+                "metro_stations": [],
+                "id": "17819865"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:12+0300",
+            "created_at": "2026-05-05T18:08:12+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812273",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812273?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812273",
+            "relations": [],
+            "employer": {
+                "id": "3551348",
+                "name": "Ласточка маркет",
+                "url": "https://api.hh.ru/employers/3551348",
+                "alternate_url": "https://hh.ru/employer/3551348",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/3630905.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/3630907.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/3630908.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=3551348",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Знание основ бухгалтерского учета и налогового законодательства. Уверенное владение программами 1С: Бухгалтерия, 1С: Предприятие 8. Внимательность к деталям...",
+                "responsibility": "Ведение бухгалтерского и налогового учета компании. Проведение сверок расчетов с контрагентами. Контроль за документооборотом и своевременным отражением операций. "
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "FLEXIBLE",
+                    "name": "По договорённости"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FLEXIBLE",
+                    "name": "Свободный"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "18",
+                    "name": "Бухгалтер"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812270",
+            "premium": false,
+            "name": "Стажер в HR",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": true,
+            "area": {
+                "id": "1",
+                "name": "Москва",
+                "url": "https://api.hh.ru/areas/1"
+            },
+            "salary": null,
+            "salary_range": null,
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Москва",
+                "street": "Ленинский проспект",
+                "building": "111к1",
+                "lat": 55.661328,
+                "lng": 37.509343,
+                "description": null,
+                "raw": "Москва, Ленинский проспект, 111к1",
+                "metro": {
+                    "station_name": "Калужская",
+                    "line_name": "Калужско-Рижская",
+                    "station_id": "6.41",
+                    "line_id": "6",
+                    "lat": 55.656682,
+                    "lng": 37.540075,
+                    "hex_color": "F07E24"
+                },
+                "metro_stations": [
+                    {
+                        "station_name": "Калужская",
+                        "line_name": "Калужско-Рижская",
+                        "station_id": "6.41",
+                        "line_id": "6",
+                        "lat": 55.656682,
+                        "lng": 37.540075,
+                        "hex_color": "F07E24"
+                    },
+                    {
+                        "station_name": "Проспект Вернадского",
+                        "line_name": "Сокольническая",
+                        "station_id": "1.118",
+                        "line_id": "1",
+                        "lat": 55.676549,
+                        "lng": 37.504584,
+                        "hex_color": "E42313"
+                    }
+                ],
+                "id": "1998741"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:04+0300",
+            "created_at": "2026-05-05T18:08:04+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812270",
+            "branding": {
+                "type": "MAKEUP",
+                "tariff": null
+            },
+            "show_logo_in_search": true,
+            "show_contacts": false,
+            "insider_interview": {
+                "id": "32004",
+                "url": "https://hh.ru/interview/32004?employerId=8121"
+            },
+            "url": "https://api.hh.ru/vacancies/132812270?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812270",
+            "relations": [],
+            "employer": {
+                "id": "8121",
+                "name": "Р-Фарм",
+                "url": "https://api.hh.ru/employers/8121",
+                "alternate_url": "https://hh.ru/employer/8121",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/482718.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/482719.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/482720.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=8121",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Знание Excel. Желательно иметь опыт работы в рекрутменте.",
+                "responsibility": "Описывать и анализировать текущие процессы (as-is / to-be), выявлять узкие места и точки для оптимизации. Работать с данными в..."
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "HYBRID",
+                    "name": "Гибрид"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "69",
+                    "name": "Менеджер по персоналу"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "noExperience",
+                "name": "Нет опыта"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": true,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812268",
+            "premium": false,
+            "name": "Торговый представитель",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "19",
+                "name": "Брянск",
+                "url": "https://api.hh.ru/areas/19"
+            },
+            "salary": {
+                "from": 50000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 50000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Брянск",
+                "street": "Московский проезд",
+                "building": "10",
+                "lat": 53.218238,
+                "lng": 34.421968,
+                "description": null,
+                "raw": "Брянск, Московский проезд, 10",
+                "metro": null,
+                "metro_stations": [],
+                "id": "21358640"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:03+0300",
+            "created_at": "2026-05-05T18:08:03+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812268",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812268?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812268",
+            "relations": [],
+            "employer": {
+                "id": "1894070",
+                "name": "Томич",
+                "url": "https://api.hh.ru/employers/1894070",
+                "alternate_url": "https://hh.ru/employer/1894070",
+                "logo_urls": null,
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1894070",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Опыт работы от 1 года. - Активная жизненная позиция и Вы нацелены на результат. - Уверенный пользователь ПК (офисный пакет и желательно...",
+                "responsibility": "Oсуществление прямых продаж на закреплённой теppитopии. - Beдeниe перегoвopoв. Зaключениe договopoв пoстaвки. - Пoддержание и развитие клиентскoй базы, поиcк новыx клиентов. - "
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": true,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "FIELD_WORK",
+                    "name": "Разъездной"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [
+                {
+                    "id": "SELF_EMPLOYED",
+                    "name": "с самозанятым"
+                },
+                {
+                    "id": "INDIVIDUAL_PERSON",
+                    "name": "с физлицом"
+                }
+            ],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "129",
+                    "name": "Торговый представитель"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812269",
+            "premium": false,
+            "name": "Администратор в Киберспортивный клуб TRUE GAMERS",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "11",
+                "name": "Барнаул",
+                "url": "https://api.hh.ru/areas/11"
+            },
+            "salary": {
+                "from": 35000,
+                "to": 45000,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 35000,
+                "to": 45000,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": null
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Барнаул",
+                "street": "улица 65 лет Победы",
+                "building": "17",
+                "lat": 53.353703,
+                "lng": 83.667244,
+                "description": null,
+                "raw": "Барнаул, улица 65 лет Победы, 17",
+                "metro": null,
+                "metro_stations": [],
+                "id": "16588776"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:03+0300",
+            "created_at": "2026-05-05T18:08:03+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812269",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812269?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812269",
+            "relations": [],
+            "employer": {
+                "id": "11289085",
+                "name": "True Gamers (ИП Жбанков Алексей Евгеньевич)",
+                "url": "https://api.hh.ru/employers/11289085",
+                "alternate_url": "https://hh.ru/employer/11289085",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/6853761.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/6853762.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/6853763.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=11289085",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Коммуникабельность. Активность. Желание обучаться. Знание игр, настроек ПК и тд. Стрессоустойчивость. Ответственность.",
+                "responsibility": "Работа с гостями в зале, соц. сетях и по телефону. Работа с кассой. Продажа на кассе напитков и тд. "
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [],
+            "working_hours": [
+                {
+                    "id": "HOURS_12",
+                    "name": "12 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "OTHER",
+                    "name": "Другое"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "8",
+                    "name": "Администратор"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812265",
+            "premium": false,
+            "name": "Стоматолог-гигиенист",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "237",
+                "name": "Сочи",
+                "url": "https://api.hh.ru/areas/237"
+            },
+            "salary": {
+                "from": 60000,
+                "to": 120000,
+                "currency": "RUR",
+                "gross": true
+            },
+            "salary_range": {
+                "from": 60000,
+                "to": 120000,
+                "currency": "RUR",
+                "gross": true,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Сочи",
+                "street": "микрорайон Заречный, Абрикосовая улица",
+                "building": "2/6",
+                "lat": 43.613793,
+                "lng": 39.742663,
+                "description": null,
+                "raw": "Сочи, микрорайон Заречный, Абрикосовая улица, 2/6",
+                "metro": null,
+                "metro_stations": [],
+                "id": "21364028"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:02+0300",
+            "created_at": "2026-05-05T18:08:02+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812265",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812265?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812265",
+            "relations": [],
+            "employer": {
+                "id": "4135031",
+                "name": "Семейная стоматология Simclinic",
+                "url": "https://api.hh.ru/employers/4135031",
+                "alternate_url": "https://hh.ru/employer/4135031",
+                "logo_urls": null,
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4135031",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Опыт работы от года. Полная занятость. Действующий сертификат гигиениста стоматологического. Профессиональные навыки: соблюдение стандартов сервиса клиники, работа по протоколам GBT. ",
+                "responsibility": "Проведение профилактических процедур. Соблюдение протоколов ведения приёма. Ведение медицинской документации. Реминерализация, AIRFLOW Prophylaxis MASTER и другие процедуры. Обучение пациентов правилам..."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_6",
+                    "name": "6 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "24",
+                    "name": "Врач"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812266",
+            "premium": false,
+            "name": "Администратор клиники косметологии",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "75",
+                "name": "Псков",
+                "url": "https://api.hh.ru/areas/75"
+            },
+            "salary": {
+                "from": 39000,
+                "to": 39000,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 39000,
+                "to": 39000,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Псков",
+                "street": "Советская набережная",
+                "building": "4",
+                "lat": 57.822404,
+                "lng": 28.331463,
+                "description": null,
+                "raw": "Псков, Советская набережная, 4",
+                "metro": null,
+                "metro_stations": [],
+                "id": "14005204"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:02+0300",
+            "created_at": "2026-05-05T18:08:02+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812266",
+            "show_contacts": false,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812266?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812266",
+            "relations": [],
+            "employer": {
+                "id": "1903326",
+                "name": "Клиника",
+                "url": "https://api.hh.ru/employers/1903326",
+                "alternate_url": "https://hh.ru/employer/1903326",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/6546719.jpg",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/6546721.jpeg",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/6546722.jpeg"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1903326",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Опыт работы администратором в сфере красоты или спа - преимущество. Грамотная устная и письменная речь. Организованность, ответственность и внимательность к деталям. ",
+                "responsibility": "Приветствие клиентов и оказание первоклассного сервиса. Организация записи на процедуры и консультации. Консультирование по услугам клиники и их стоимости. "
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                },
+                {
+                    "id": "HOURS_12",
+                    "name": "12 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                },
+                {
+                    "id": "TWO_ON_TWO_OFF",
+                    "name": "2/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "8",
+                    "name": "Администратор"
+                }
+            ],
+            "accept_incomplete_resumes": false,
+            "experience": {
+                "id": "between3And6",
+                "name": "От 3 до 6 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812267",
+            "premium": false,
+            "name": "Заведующий хозяйством - Рабочий по зданию",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "87",
+                "name": "Тамбов",
+                "url": "https://api.hh.ru/areas/87"
+            },
+            "salary": {
+                "from": 35000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 35000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Тамбов",
+                "street": "Базарная улица",
+                "building": "168",
+                "lat": 52.734728,
+                "lng": 41.440721,
+                "description": null,
+                "raw": "Тамбов, Базарная улица, 168",
+                "metro": null,
+                "metro_stations": [],
+                "id": "3395998"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:08:02+0300",
+            "created_at": "2026-05-05T18:08:02+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812267",
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812267?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812267",
+            "relations": [],
+            "employer": {
+                "id": "4260811",
+                "name": "Здоровье",
+                "url": "https://api.hh.ru/employers/4260811",
+                "alternate_url": "https://hh.ru/employer/4260811",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/3335723.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/3335724.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/3335725.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=4260811",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": null,
+                "responsibility": "Поддержание в рабочем состоянии оборудования. Проведение текущего ремонта. Хозяйственное обеспечение деятельности гостиницы. Обеспечение хранения соответствующих хозяйственных ценностей."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "102",
+                    "name": "Разнорабочий"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812264",
+            "premium": false,
+            "name": "Управляющий - администратор",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": false,
+            "area": {
+                "id": "2044",
+                "name": "Наро-Фоминск (Московская область)",
+                "url": "https://api.hh.ru/areas/2044"
+            },
+            "salary": {
+                "from": 90000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 90000,
+                "to": null,
+                "currency": "RUR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": {
+                    "id": "TWICE_PER_MONTH",
+                    "name": "Два раза в месяц"
+                }
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Наро-Фоминск",
+                "street": "Московская улица",
+                "building": "11",
+                "lat": 55.382124,
+                "lng": 36.752126,
+                "description": null,
+                "raw": "Наро-Фоминск, Московская улица, 11",
+                "metro": null,
+                "metro_stations": [],
+                "id": "25721551"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:07:54+0300",
+            "created_at": "2026-05-05T18:07:54+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812264",
+            "branding": {
+                "type": "MAKEUP",
+                "tariff": null
+            },
+            "show_logo_in_search": true,
+            "show_contacts": true,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812264?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812264",
+            "relations": [],
+            "employer": {
+                "id": "1066298",
+                "name": "FONBET",
+                "url": "https://api.hh.ru/employers/1066298",
+                "alternate_url": "https://hh.ru/employer/1066298",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original/1465337.png",
+                    "90": "https://img.hhcdn.ru/employer-logo/7480954.png",
+                    "240": "https://img.hhcdn.ru/employer-logo/7480955.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=1066298",
+                "country_id": 1,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Понимание принципов качественного клиентского сервиса. Умение общаться грамотно и вежливо. Опыт работы администратором в сфере услуг от 1 года. ",
+                "responsibility": "Встреча и консультирование гостей клуба. Работа с VIP гостями. Регистрация новых клиентов. Формирование отчетности."
+            },
+            "contacts": {
+                "name": null,
+                "phones": []
+            },
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_9",
+                    "name": "9 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": true,
+            "civil_law_contracts": [],
+            "night_shifts": true,
+            "professional_roles": [
+                {
+                    "id": "8",
+                    "name": "Администратор"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        },
+        {
+            "id": "132812263",
+            "premium": false,
+            "name": "Медсестра/Медбрат (Ассистент стоматолога)",
+            "department": null,
+            "has_test": false,
+            "response_letter_required": true,
+            "area": {
+                "id": "2239",
+                "name": "Барановичи",
+                "url": "https://api.hh.ru/areas/2239"
+            },
+            "salary": {
+                "from": 2000,
+                "to": null,
+                "currency": "BYR",
+                "gross": false
+            },
+            "salary_range": {
+                "from": 2000,
+                "to": null,
+                "currency": "BYR",
+                "gross": false,
+                "mode": {
+                    "id": "MONTH",
+                    "name": "За месяц"
+                },
+                "frequency": null
+            },
+            "type": {
+                "id": "open",
+                "name": "Открытая"
+            },
+            "address": {
+                "city": "Барановичи",
+                "street": "улица Димитрова",
+                "building": "9",
+                "lat": 53.133353439128,
+                "lng": 26.019161973627583,
+                "description": null,
+                "raw": "Барановичи, улица Димитрова, 9",
+                "metro": null,
+                "metro_stations": [],
+                "id": "5179276"
+            },
+            "response_url": null,
+            "sort_point_distance": null,
+            "published_at": "2026-05-05T18:07:53+0300",
+            "created_at": "2026-05-05T18:07:53+0300",
+            "archived": false,
+            "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=132812263",
+            "show_contacts": false,
+            "insider_interview": null,
+            "url": "https://api.hh.ru/vacancies/132812263?host=hh.ru",
+            "alternate_url": "https://hh.ru/vacancy/132812263",
+            "relations": [],
+            "employer": {
+                "id": "5187194",
+                "name": "НьюСмайл",
+                "url": "https://api.hh.ru/employers/5187194",
+                "alternate_url": "https://hh.ru/employer/5187194",
+                "logo_urls": {
+                    "original": "https://img.hhcdn.ru/employer-logo-original-round/4168687.png",
+                    "90": "https://img.hhcdn.ru/employer-logo-round/4168688.png",
+                    "240": "https://img.hhcdn.ru/employer-logo-round/4168689.png"
+                },
+                "vacancies_url": "https://api.hh.ru/vacancies?employer_id=5187194",
+                "country_id": 4,
+                "accredited_it_employer": false,
+                "trusted": true
+            },
+            "snippet": {
+                "requirement": "Медицинское образование. II квалификационная категория. Вежливость и тактичность. Аккуратность. Желание работать и развиваться.",
+                "responsibility": null
+            },
+            "contacts": null,
+            "accept_temporary": false,
+            "fly_in_fly_out_duration": [],
+            "work_format": [
+                {
+                    "id": "ON_SITE",
+                    "name": "На месте работодателя"
+                }
+            ],
+            "working_hours": [
+                {
+                    "id": "HOURS_8",
+                    "name": "8 часов"
+                }
+            ],
+            "work_schedule_by_days": [
+                {
+                    "id": "FIVE_ON_TWO_OFF",
+                    "name": "5/2"
+                }
+            ],
+            "accept_labor_contract": false,
+            "civil_law_contracts": [],
+            "night_shifts": false,
+            "professional_roles": [
+                {
+                    "id": "64",
+                    "name": "Медицинская сестра, медицинский брат"
+                }
+            ],
+            "accept_incomplete_resumes": true,
+            "experience": {
+                "id": "between1And3",
+                "name": "От 1 года до 3 лет"
+            },
+            "employment_form": {
+                "id": "FULL",
+                "name": "Полная"
+            },
+            "internship": false,
+            "adv_response_url": null,
+            "is_adv_vacancy": false,
+            "adv_context": null
+        }
+    ],
+    "found": 903394,
+    "pages": 100,
+    "page": 0,
+    "per_page": 20,
+    "clusters": null,
+    "arguments": null,
+    "fixes": null,
+    "suggests": null,
+    "alternate_url": "https://hh.ru/search/vacancy?enable_snippets=true"
+}
